@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.firebaseauthapp-debug-39:/layout_activity_login.xml.flat",
+        "source": "com.example.firebaseauthapp-main-41:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.firebaseauthapp-debug-39:/layout_activity_main.xml.flat",
+        "source": "com.example.firebaseauthapp-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.firebaseauthapp-debug-39:/layout_activity_signup.xml.flat",
+        "source": "com.example.firebaseauthapp-main-41:/layout/activity_signup.xml"
+    }
+]

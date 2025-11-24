@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+id btnLogin
+id btnRegister
+id btnSignUp
+id btnToSignUp
+id emailInput
+id etEmail
+id etPassword
+id passInput
+layout activity_login
+layout activity_main
+layout activity_signup
+string app_name
+string email
+string gcm_defaultSenderId
+string google_api_key
+string google_app_id
+string google_crash_reporting_api_key
+string google_storage_bucket
+string login
+string password
+string project_id
+string signup
+style Theme.FirebaseAuthApp
